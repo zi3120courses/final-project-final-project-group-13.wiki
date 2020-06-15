@@ -1,5 +1,4 @@
 Repository: https://github.com/EddyAnalytics/eddy-automl-backend
-
 Docker Image: https://hub.docker.com/repository/docker/eddyanalytics/eddy-automl-backend
 
 The backend service has been written in the Django web framework and provides two main functions in the project:
