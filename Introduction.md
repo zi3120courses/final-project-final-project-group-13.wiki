@@ -1,1 +1,1 @@
-Welcome to the final-project-final-project-group-13 wiki!
+Eddy AutoML is an automated machine learning platform for streaming data.
