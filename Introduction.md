@@ -2,7 +2,7 @@ Eddy AutoML is an automated machine learning platform for streaming data.
 
 The field of automated machine learning (AutoML) researches tools that try to find the best ML algorithm and parameters for a dataset with minimal user input and ML knowledge. Performing AutoML on streaming data rather than batch data introduces new challenges such as data drift, online algorithm selection, online meta-feature extraction, etc. Eddy AutoML provides an easy way to create, deploy and monitor ML jobs for streaming data using a user interface. The following screenshot shows how the metrics for a job look after deployment.
 
-![Eddy AutoML Job](https://imgur.com/YwWoH8s)
+![Eddy AutoML Job](https://i.imgur.com/YwWoH8s.png)
 
 Using streaming data represents a continuously growing trend in developing platforms architectures. Patterns such as Pub/Sub and Lambda architectures are now widely adopted and easier to deploy. Brokers such as Apache Kafka are the core of such architectures and ensure communication between all the (micro-)services involved.
 
